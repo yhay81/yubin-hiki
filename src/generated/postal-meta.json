@@ -1,10 +1,10 @@
 {
-  "csv_bytes": 18358764,
-  "data_updated_at": "2026-10-30",
+  "csv_bytes": 18370360,
+  "data_updated_at": "2026-12-28",
   "prefectures": 47,
-  "rows": 124527,
-  "sha256": "db92fcf624bb7280e6f51900aebe03adeafbd168796e59412dbc22a80abb85b9",
+  "rows": 124576,
+  "sha256": "814d70ebebab69d4c62fd03f5ec04e113716310fa9d04ec73c9172a639f13376",
   "source_url": "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/utf_ken_all.zip",
-  "unique_postal_codes": 120721,
-  "zip_bytes": 2033286
+  "unique_postal_codes": 120771,
+  "zip_bytes": 2034107
 }
